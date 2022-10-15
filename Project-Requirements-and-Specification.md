@@ -10,7 +10,7 @@ Document Revision History
 
 Project Abstract
 ---
-JJDD is a service that provides high-quality political/social information to users. Now, people get information depending on one’s propensity, thus it’s hard to get unbiased information. Object to this state, we aim to share diverse perspectives on one issue by providing various news, both Democracy and Republican stances. Plus, JJDD offers a survey and comments function to share one’s assertions with many others, who have different views on the same issue liberally.
+JJDD is a service that provides high-quality political/social information to users. Now, people get information depending on one’s propensity, thus it’s hard to get unbiased information. Object to this state, we aim to share diverse perspectives on one issue by providing various news, both progressive and conservative political stances. Plus, JJDD offers a survey and comments function to share one’s assertions with many others, who have different views on the same issue liberally.
 
 Customer
 ---
