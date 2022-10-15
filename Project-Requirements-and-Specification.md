@@ -20,9 +20,10 @@ Customer
 * People who want to see a summary of information about political parties and politicians.
 
 Competitive Landscape
-정치 In : It provides information about politicians and offers a function of constituency check, but does not have functions of providing progressive/conservative news at once and share about it.
+---
+* 정치 In : It provides information about politicians and offers a function of constituency check, but does not have functions of providing progressive/conservative news at once and share about it.
 
-옥소 폴리틱스 : It provides a votes/comments function that helps to debate about a social issue. But it does not offer a function that provides summary on politicians' information .
+* 옥소 폴리틱스 : It provides a votes/comments function that helps to debate about a social issue. But it does not offer a function that provides summary on politicians' information .
 
 User Stories
 ---
