@@ -45,7 +45,7 @@ Design and Planning Document
 </ul>
 <p>Main Page Carousel</p>
 <ul>
-<li>like Bing Bing turning Carousel</li>
+<li>Implement carousel with crawled news articles, petition, quora, and other selected information</li>
 </ul>
 <p>Login page (/login)</p>
 <ul>
