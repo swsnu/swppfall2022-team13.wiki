@@ -161,8 +161,8 @@ Sign up | /api/signup/ |   | O |   |  
 Sign in | /api/signin/ |   | O |   |  
 Sign out | /api/signout/ | O |   |   |  
 User Profile | /api/user/int:id/ | O |   | O | O
-Get news list | /api/news/ | O |   |   |  
-Get detail news | /api/news/int:id/ | O |   |   | O
+Get article list | /api/article/ | O |   |   |  
+Get detail article | /api/article/int:id/ | O |   |   | O
 Get quora list | /api/quora/ | O |   |   |  
 Get detail quora | /api/quora/int:id/ | O |   |   | O
 Get petition list | /api/petition/ | O |   |   |  
