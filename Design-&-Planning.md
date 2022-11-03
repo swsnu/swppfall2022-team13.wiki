@@ -4,7 +4,7 @@ Design and Planning Document
 10/26/2022, version 1.0</p>
 <p><strong>Document Revision History</strong></p>
 <pre><code>        Rev. 1.0 2022-10-29 - initial version
-<pre><code>        Rev. 1.1 2022-11-03 - API edit
+<br>        Rev. 1.1 2022-10-29 - API edit
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
 <h3><strong>FrontEnd and BackEnd</strong></h3>
