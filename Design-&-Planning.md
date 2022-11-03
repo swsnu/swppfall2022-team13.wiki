@@ -4,6 +4,7 @@ Design and Planning Document
 10/26/2022, version 1.0</p>
 <p><strong>Document Revision History</strong></p>
 <pre><code>        Rev. 1.0 2022-10-29 - initial version
+<pre><code>        Rev. 1.1 2022-11-03 - API edit
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
 <h3><strong>FrontEnd and BackEnd</strong></h3>
@@ -161,8 +162,8 @@ Sign up | /api/signup/ |   | O |   |  
 Sign in | /api/signin/ |   | O |   |  
 Sign out | /api/signout/ | O |   |   |  
 User Profile | /api/user/int:id/ | O |   | O | O
-Get article list | /api/article/ | O |   |   |  
-Get detail article | /api/article/int:id/ | O |   |   | O
+Article list | /api/article/ | O | O |  |  
+Detail article | /api/article/int:id/ | O |   |   | O
 Get quora list | /api/quora/ | O |   |   |  
 Get detail quora | /api/quora/int:id/ | O |   |   | O
 Get petition list | /api/petition/ | O |   |   |  
