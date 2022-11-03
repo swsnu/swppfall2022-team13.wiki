@@ -157,8 +157,8 @@ Design and Planning Document
 
 
 Description | API endpoint | GET | POST | PUT | DELETE
--- | -- | -- | -- | -- | --
-Sign up | /api/signup/ |   | O |   |  
+-- | -- | :--: | :--: | :--: | :--:
+Sign up | /api/signup/ |   |O|   |   
 Sign in | /api/signin/ |   | O |   |  
 Sign out | /api/signout/ | O |   |   |  
 User Profile | /api/user/int:id/ | O |   | O | O
