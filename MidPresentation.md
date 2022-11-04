@@ -1,16 +1,16 @@
 # MidPresentation
 
 ## Presentation Structure
-1. 전반적인 프로젝트 설명(2분)
-2. 데모(4분)
-3. Q&A(4분)
+1. Overall project description(2 min)
+2. Demo(4 min)
+3. Q&A(4 min)
 
-### 1. 전반적인 프로젝트 설명(2분)
-- 프로젝트 목적
-- 대상
-- 구현할 기능 소개
+### 1. Overall project description(2 min)
+- Purpose of the project
+- Target
+- Introduction of core features
 
-  a) 정치 관련 뉴스 큐레이션(+ 선택 기사의 반대 관점의 뉴스 제공)
+  a) Political news curation(+ 선택 기사의 반대 관점의 뉴스 제공)
 
   b) 정치인 및 정당 관련 객관적 정보 제공
 
