@@ -10,7 +10,7 @@
 - Target
 - Introduction of core features
 
-  a) Political news curation(+ 선택 기사의 반대 관점의 뉴스 제공)
+  a) Political news curation
 
   b) Giving information of political parties or politicians
 
