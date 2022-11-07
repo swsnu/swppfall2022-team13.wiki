@@ -14,8 +14,6 @@
 
   b) Giving information of political parties or politicians
 
-  c) Online Quora
-
 
 ***
 
@@ -25,7 +23,6 @@
   - Main Page
   - News curation page
   - Information of political parties or politicians page
-  - Quora page
 
 - Introduction and demonstration of crawler for news curation
   - Introduction of crawling logic
