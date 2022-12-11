@@ -1,16 +1,14 @@
 <h2>Design and Planning Document</h2>
-<p>JungJung DangDang (JJDD)
-Design and Planning Document
-10/26/2022, version 1.0</p>
+<p>JungJung DangDang (JJDD): Team 13
+Design and Planning Document</p>
 <p><strong>Document Revision History</strong></p>
 <pre><code>        Rev. 1.0 2022-10-29 - initial version
 <br>        Rev. 1.1 2022-11-03 - API edit
+<br>        Rev. 2.1 2022-12-10 - API Revision
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
 <h3><strong>FrontEnd and BackEnd</strong></h3>
-<p>
-<img width="669" alt="스크린샷 2022-10-27 오전 11 59 27" src="https://user-images.githubusercontent.com/47096273/198694730-916144c5-e747-4f78-b4c0-8cce0d6282ab.png">
-</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/949e6694-841e-4865-883b-6a6f46b13821/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-10-27_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.59.27.png" alt="스크린샷 2022-10-27 오전 11.59.27.png"></p>
 <ul>
 <li>Frontend
 <ul>
@@ -41,7 +39,6 @@ Design and Planning Document
 <li>User can click ‘quora’ -&gt; redirect to the quora page</li>
 <li>User can click ‘profile’ -&gt; redirect to their user detail page</li>
 <li>User can click ‘petition’ -&gt; redirect to the petition list page</li>
-<li>User can click ‘VS-Survey’ -&gt; redirect to the survey list page</li>
 <li>User can click ‘news’ -&gt; redirect to the news list page</li>
 </ul>
 <p>Main Page Carousel</p>
@@ -67,12 +64,13 @@ Design and Planning Document
 <p>Main page(/main)</p>
 <ul>
 <li>Show buttons and carousel</li>
-<li>If the user clicks ‘User Page Button’, the page is redirected to the user page.</li>
-<li>If the user clicks ‘Survey Button’, the page is redirected to the survey page.</li>
-<li>If the user clicks ‘Politician Page Button’, the page is redirected to the politician page.</li>
-<li>If the user clicks ‘News Page Button’, the page is redirected to the news page.</li>
+<li>If the user clicks ‘User Page Button’, the page is redirected to the user page or login page</li>
+<li>If the user clicks ‘Politician Page Button’, the page is redirected to the politician list page.</li>
+<li>If the user clicks ‘News Page Button’, the page is redirected to the news list page.</li>
 <li>If the user clicks ‘News curation image component’ in the carousel, the page is redirected to the news detail page.</li>
-<li>If the user clicks ‘Survey image component’ in the carousel, the page is redirected to the survey detail page.</li>
+<li>If the user clicks ‘Petition image component’ in the carousel, the page is redirected to the petition detail page.</li>
+<li>If the user clicks ‘Politician image component’ in the carousel, the page is redirected to the politician detail page.</li>
+<li>If the user clicks ‘Quora image component’ in the carousel, the page is redirected to the quora detail page.</li>
 </ul>
 <p>News List Page (/news)</p>
 <ul>
@@ -96,45 +94,18 @@ Design and Planning Document
 <li>It can be accessed by pressing create button</li>
 <li>User can create petition</li>
 </ul>
-<p>Petition Edit Page (/petition/edit)</p>
-<ul>
-<li>It can be accessed by the creator of petitoin by pressing edit button from Petition Detail Page</li>
-<li>User can edit petition</li>
-</ul>
 <p>Petition Detail Page (/petition/:id)</p>
 <ul>
 <li>User can see the detailed view of petition title they clicked on</li>
 <li>It can be accessed either from Petition List Page or from Main Page Carousel.</li>
 <li>User can express their opinions by pressing ‘공감’ buttons → count increases</li>
 </ul>
-<p>Survey List Page (/survey)</p>
-<ul>
-<li>It can be accessed by pressing button at Navbar</li>
-<li>User can see the list of Sruveys created</li>
-<li>User can click each survey → redirect to survey detail page</li>
-</ul>
-<p>Survey Create Page (/survey/create)</p>
-<ul>
-<li>It can be accessed by pressing create button</li>
-<li>User can create VS vote survey</li>
-</ul>
-<p>Survey Detail Page (/survey/:id)</p>
-<ul>
-<li>User can see the detailed view of surveys title they clicked on</li>
-<li>It can be accessed either from Suvey List Page or from Main Page Carousel.</li>
-<li>User can express their opinions by pressing buttons at each VS</li>
-</ul>
 <p>Quora List Page (/quora)</p>
 <ul>
 <li>It can be accessed by pressing button at Navbar</li>
 <li>User can see the list of Quoras opened</li>
 <li>User can click each quora → redirect to survey detail page</li>
-<li>Politician user can click create quora → redirect to quora create page</li>
-</ul>
-<p>Quora Create Page (/quora/create)</p>
-<ul>
-<li>It can be accessed by Politician user pressing create button</li>
-<li>Politician User can open his quora</li>
+<li>Politician user can click open quora → check if politician ID → quora opened</li>
 </ul>
 <p>Quora Detail Page (/quora/:id)</p>
 <ul>
@@ -157,20 +128,23 @@ Design and Planning Document
 
 
 Description | API endpoint | GET | POST | PUT | DELETE
--- | -- | :--: | :--: | :--: | :--:
-Sign up | /api/signup/ |   |O|   |   
-Sign in | /api/signin/ |   | O |   |  
-Sign out | /api/signout/ | O |   |   |  
-User Profile | /api/user/int:id/ | O |   | O | O
-Article list | /api/article/ | O | O |  |  
-Detail article | /api/article/int:id/ | O |   |   | O
-Get quora list | /api/quora/ | O |   |   |  
+-- | -- | -- | -- | -- | --
+Sign up | /api/user/signup/ |   | O |   |  
+Sign in | /api/user/signin/ |   | O |   |  
+Sign out | /api/user/signout/ | O |   |   |  
+User token | /api/user/token/ | O |   |   |  
+Login confirmation | /api/user/isLogin/ | O |   |   |  
+Get news list | /api/news/ | O | O |   |  
+Get detail news | /api/news/int:id/ | O |   |   | O
+Get quora list | /api/quora/ | O | O |   |  
 Get detail quora | /api/quora/int:id/ | O |   |   | O
-Get petition list | /api/petition/ | O |   |   |  
-Get detail petition | /api/petition/int:id/ | O |   | O | O
-Carousel content | /api/recommend/ | O |   |   |  
-Get politician list | /api/politician/ | O |   |   |  
+Get petition list | /api/petition/ | O | O |   |  
+Get detail petition | /api/petition/int:id/ | O |   |   | O
+Get politician list | /api/politician/ | O | O |   |  
 Get politician detail | /api/politician/int:id/ | O |   |   | O
+Politician confirmation | /api/politician/isPlolitician |   | O |   |  
+Get remark | /api/comment/ | O | O |   |  
+Geet remark detail | /api/comment/int:id/ | O |   |   | O
 
 
 <h1><strong>Testing Plan</strong></h1>
