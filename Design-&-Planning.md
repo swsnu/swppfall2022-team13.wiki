@@ -8,7 +8,7 @@ Design and Planning Document</p>
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
 <h3><strong>FrontEnd and BackEnd</strong></h3>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/949e6694-841e-4865-883b-6a6f46b13821/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-10-27_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.59.27.png" alt="스크린샷 2022-10-27 오전 11.59.27.png"></p>
+<img width="669" alt="스크린샷 2022-10-27 오전 11 59 27" src="https://user-images.githubusercontent.com/47096273/198694730-916144c5-e747-4f78-b4c0-8cce0d6282ab.png">
 <ul>
 <li>Frontend
 <ul>
