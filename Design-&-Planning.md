@@ -140,7 +140,7 @@ User token | /api/user/token/ | O |   |   |  
 Login confirmation | /api/user/isLogin/ | O |   |   |  
 Get news list | /api/news/ | O | O |   |  
 Get detail news | /api/news/int:id/ | O |   |   | O
-Get related news | /api/news/related/int:id/ | O |   |   | O
+Get related news | /api/news/related/int:id/ | O | O |   |  
 Get quora list | /api/quora/ | O | O |   |  
 Get detail quora | /api/quora/int:id/ | O |   |   | O
 Get petition list | /api/petition/ | O | O |   |  
