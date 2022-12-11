@@ -58,11 +58,12 @@ User Stories
 - **News curation**
 
   - Actor: User who wants to read news about specific issue from various perspectives.
-  - Preconditions: The user is already logged in.
+  - Preconditions: None
   - Trigger: Logged in user clicks the component which displays news on the main page.
   - Scenario:
     - The user is on the main page and wants to see the detail news.
     - The user clicks the news component in the carousel and can see the detail content of the news and other news written in different perspective about the same issue.
+
   - Exception
     - No exceptions.
   - Acceptance test
