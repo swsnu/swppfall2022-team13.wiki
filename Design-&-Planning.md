@@ -4,7 +4,8 @@ Design and Planning Document</p>
 <p><strong>Document Revision History</strong></p>
 <pre><code>        Rev. 1.0 2022-10-29 - initial version
 <br>        Rev. 1.1 2022-11-03 - API edit
-<br>        Rev. 2.1 2022-12-10 - API Revision
+<br>        Rev. 2.1 2022-12-09 - API Revision
+<br>        Rev. 2.2 2022-12-10 - API Revision
 <br>        Rev. 2.2 2022-12-11 - API Revision
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
@@ -139,6 +140,7 @@ User token | /api/user/token/ | O |   |   |  
 Login confirmation | /api/user/isLogin/ | O |   |   |  
 Get news list | /api/news/ | O | O |   |  
 Get detail news | /api/news/int:id/ | O |   |   | O
+Get related news | /api/news/related/int:id/ | O |   |   | O
 Get quora list | /api/quora/ | O | O |   |  
 Get detail quora | /api/quora/int:id/ | O |   |   | O
 Get petition list | /api/petition/ | O | O |   |  
