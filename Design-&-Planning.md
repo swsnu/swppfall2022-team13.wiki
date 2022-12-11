@@ -5,6 +5,7 @@ Design and Planning Document</p>
 <pre><code>        Rev. 1.0 2022-10-29 - initial version
 <br>        Rev. 1.1 2022-11-03 - API edit
 <br>        Rev. 2.1 2022-12-10 - API Revision
+<br>        Rev. 2.2 2022-12-11 - API Revision
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
 <h3><strong>FrontEnd and BackEnd</strong></h3>
@@ -127,6 +128,8 @@ Design and Planning Document</p>
 <h3>API</h3>
 
 
+
+
 Description | API endpoint | GET | POST | PUT | DELETE
 -- | -- | -- | -- | -- | --
 Sign up | /api/user/signup/ |   | O |   |  
@@ -140,11 +143,15 @@ Get quora list | /api/quora/ | O | O |   |  
 Get detail quora | /api/quora/int:id/ | O |   |   | O
 Get petition list | /api/petition/ | O | O |   |  
 Get detail petition | /api/petition/int:id/ | O |   |   | O
+Vote/Unvote | /api/petition/int:id/ |   |   | O |  
 Get politician list | /api/politician/ | O | O |   |  
 Get politician detail | /api/politician/int:id/ | O |   |   | O
 Politician confirmation | /api/politician/isPlolitician |   | O |   |  
 Get remark | /api/comment/ | O | O |   |  
 Geet remark detail | /api/comment/int:id/ | O |   |   | O
+
+
+
 
 
 <h1><strong>Testing Plan</strong></h1>
