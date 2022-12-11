@@ -5,7 +5,9 @@ Requirements and Specification Document<br />
 
 Document Revision History
 ---
-* Rev. 1.0 2022-10-15 - initial version
+<p><strong>Document Revision History</strong></p>
+<pre><code>        Rev. 1.0 2022-10-15 - initial version
+<br>        Rev. 2.1 2022-12.10 - API edit
 
 
 Project Abstract
