@@ -172,7 +172,7 @@ Geet remark detail | /api/comment/int:id/ | O |   |   | O
     - Content of each article is planned to be embedded in latent space using pre-trained KoBERT
     - Article recommendation will be based on highest consine similarity in the embedding space.
 
-### Crawler and Recommendation Implementation Plan
+### Logic Implementation Blueprints
 <img width="903" alt="스크린샷 2022-12-13 오후 1 29 32" src="https://user-images.githubusercontent.com/47096273/207227185-87543bea-2aa1-480c-acef-f294cd8a980d.png">
 
 
