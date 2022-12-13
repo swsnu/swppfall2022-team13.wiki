@@ -6,8 +6,8 @@ Design and Planning Document</p>
 <br>        Rev. 1.1 2022-11-03 - API edit
 <br>        Rev. 2.1 2022-12-09 - API Revision
 <br>        Rev. 2.2 2022-12-10 - API Revision
-<br>        Rev. 2.2 2022-12-11 - API Revision
-<br>        Rev. 2.3 2022-12-12 - Backend Revision
+<br>        Rev. 2.2 2022-12-11 - Backend Upadates
+<br>        Rev. 2.3 2022-12-12 - Image updates
 <br>        Rev. 2.3 2022-12-13 - Backend API url fixes
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
