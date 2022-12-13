@@ -176,33 +176,6 @@ Geet remark detail | /api/comment/int:id/ | O |   |   | O
 ### Logic Implementation Blueprints
 <img width="934" alt="스크린샷 2022-12-13 오후 1 33 53" src="https://user-images.githubusercontent.com/47096273/207227450-61f2b84e-698b-4718-9da1-8a0543a1ec5f.png">
 
-<h1><strong>Implementation Plan</strong></h1>
-<h3><strong>Sprint Plan</strong></h3>
-
-
-FrontEnd | BackEnd | Feature | Difficulties(1-5) | Expected Time(mins) | Sprints | Person
--- | -- | -- | -- | -- | -- | --
-App |   | Router and Pages | 1 | 60 | 2 | 현우
-MainPage |   | Carousel | 2 | 60 | 2 | 민호
-NewsCrawler | NewsCrawler | News Crawler for 조선, 한겨레 | 4 | 120 | 2 | 동섭, 경모
-News List Page |   | Implement working list page | 2 | 180 | 3 | 현우
-News Detail Page |   | Implement working detail page | 2 | 180 | 3 | 현우
-Politician List Page |   | Implement working list page | 2 | 180 | 3 | 민호
-Politician Detail Page |   | Implement working detail page | 2 | 180 | 3 | 민호
-News | Backend Implementation GET |   | 3 | 240 | 3 | 경모
-Users and Logins |   | Implement user backend, userpage frontend with CSRF tokens | 3 | 300 | 4 | 경모
-Quora List Page |   | Implement working list page | 2 | 120 | 4 | 현우
-Quora Detail Page |   | Implement working detail page | 2 | 120 | 4 | 현우
-NewsCrawler: Right side | Crawler | Create working crawler | 5 | 300 | 3 | 현우
-NewsCralwer: Left side | Crawler |   | 5 | 300 | 3 | 민호
-News Cralwer Cron | Cralwer |   | 5 | 300 | 5 | 경모
-News Crawler DB | Crawler |   | 5 | 300 | 4 | 현우
-News Recommendation | Recommendation | Recommendation Logic | 5 | 300 | 5 | 민호
-Recommendation DB | Recommendation |   |   | 300 | 5 | 경모
-Backend API revision |   | optimize backend APIs | 5 | 240 | 4 | 현우, 경모, 민호
-Implementation Test | Test |   | 5 | 300 | 4 | 현우, 경모, 민호
-Designs for all Pages |   | CSS designs | 5 | 400 | 5 | 경모, 민호
-Optimization |   | optimize all featurs | 5 | 400 | 5 | 경모
 
 <h1><strong>Implementation Plan</strong></h1>
 <h3><strong>Sprint Plan</strong></h3>
