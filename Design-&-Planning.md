@@ -7,6 +7,7 @@ Design and Planning Document</p>
 <br>        Rev. 2.1 2022-12-09 - API Revision
 <br>        Rev. 2.2 2022-12-10 - API Revision
 <br>        Rev. 2.2 2022-12-11 - API Revision
+<br>        Rev. 2.3 2022-12-11 - Backend Revision
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
 <h3><strong>FrontEnd and BackEnd</strong></h3>
@@ -151,6 +152,24 @@ Get politician detail | /api/politician/int:id/ | O |   |   | O
 Politician confirmation | /api/politician/isPlolitician |   | O |   |  
 Get remark | /api/comment/ | O | O |   |  
 Geet remark detail | /api/comment/int:id/ | O |   |   | O
+
+### Crawler
+
+- Crawl news from naver politics section
+- Build custom crawler from the scrat using Python
+    - BeautifulSoup
+    - request
+- Crawl interval set to 10 minutes in order to crawl various articles and keep news up-to-date
+
+### Recommendation
+
+- 1st Priority: Same topic, opposite opinion
+    - Our recommendation logic will utilize topic clustering
+    - Naver-provided Topic clustering feature will be used
+    - Topic clustering will be used to recommend articles with the same topic but has opposite politicial opions or sides
+- 2nd Priority: Item-based recommendation
+    - Content of each article is planned to be embedded in latent space using pre-trained KoBERT
+    - Article recommendation will be based on highest consine similarity in the embedding space.
 
 
 
