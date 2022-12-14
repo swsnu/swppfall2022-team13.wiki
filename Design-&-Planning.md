@@ -10,6 +10,7 @@ Design and Planning Document</p>
 <br>        Rev. 2.3 2022-12-12 - Image updates
 <br>        Rev. 2.4 2022-12-13 - Backend API url fixes
 <br>        Rev. 3.1 2022-12-13 - Implementation Plan update
+<br>        Rev. 3.1 2022-12-14 - Backend added
 </code></pre>
 <h1><strong>System Architecture</strong></h1>
 <h3><strong>FrontEnd and BackEnd</strong></h3>
@@ -142,6 +143,9 @@ Sign out | /api/user/signout/ | O |   |   |  
 User token | /api/user/token/ | O |   |   |  
 Login confirmation | /api/user/isLogin/ | O |   |   |  
 Get news list | /api/article/ | O | O |   |  
+Get news list by Politician | /api/article/string:politician_name |  | O |   |  
+News likes | /api/article/like/ | O | O |   |  
+News like state | /api/article/like/int:id/ |   | O |   |  
 Get detail news | /api/article/int:id/ | O |   |   | O
 Get related news | /api/article/related/int:id/ | O | O |   |  
 Get quora list | /api/quora/ | O | O |   |  
@@ -152,8 +156,10 @@ Vote/Unvote | /api/petition/int:id/ |   |   | O |  
 Get politician list | /api/politician/ | O | O |   |  
 Get politician detail | /api/politician/int:id/ | O |   |   | O
 Politician confirmation | /api/politician/isPlolitician |   | O |   |  
+Politician likes | /api/politician/like/ | O | O |   |  
+Politician like state | /api/politician/like/int:id/ |   | O |   |  
 Get remark | /api/comment/ | O | O |   |  
-Geet remark detail | /api/comment/int:id/ | O |   |   | O
+Get remark detail | /api/comment/int:id/ | O |   |   | O
 
 ### Crawler
 
